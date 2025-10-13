@@ -442,7 +442,7 @@ compare_model(xtrain, xtest, ytrain, ytest)
 # In[49]:
 
 
-#Using decision tree classifier as per the score
+#Using decision tree classifier
 
 
 # In[50]:
